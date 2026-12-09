@@ -7,8 +7,9 @@ data class TorrentFileModel(
 )
 
 data class Torrent(
+    val title: String = "",
     val hash: String = "",
     val torrentSize: Long = 0L,
     val trackers: List<String> = emptyList(),
-    val file_stats: List<TorrentFileModel>? = null,
+    val fileStats: List<TorrentFileModel>? = null,
 )

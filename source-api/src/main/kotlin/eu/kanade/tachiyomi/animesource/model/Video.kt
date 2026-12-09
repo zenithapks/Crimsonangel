@@ -2,6 +2,7 @@ package eu.kanade.tachiyomi.animesource.model
 
 import android.net.Uri
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import mihon.core.common.extensions.EMPTY
