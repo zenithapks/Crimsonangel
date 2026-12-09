@@ -485,15 +485,11 @@ fun ProfileStudioSheet(
                                     .background(CrimsonAngelColors.SurfaceLow)
                                     .border(
                                         width = CrimsonAngelGlassTokens.HairlineWidth,
-                                            CrimsonAngelGlassTokens.HairlineBorder
-                                        },
+                                        color = CrimsonAngelGlassTokens.HairlineBorder,
                                         shape = ShapeCard
                                     ),
                                 contentAlignment = Alignment.CenterStart
                             ) {
-                                if (!selectedBannerKey.isNullOrBlank()) {
-                                }
-
                                 Row(
                                     modifier = Modifier
                                         .fillMaxWidth()

@@ -750,24 +750,6 @@ private fun OnboardingPage2Profile(
                     ),
                 contentAlignment = Alignment.CenterStart
             ) {
-                if (!pixelBannerKey.isNullOrBlank()) {
-                    Crossfade(
-                        targetState = pixelBannerKey,
-                        animationSpec = if (reduceMotion) snap() else tween(200, easing = Motion.EaseOutQuint),
-                        label = "onboardingPreviewBanner",
-                        modifier = Modifier.matchParentSize()
-                    ) { key ->
-                            bannerKey = key,
-                            animate = true,
-                            topScrimAlpha = 0.24f,
-                            bottomScrimAlpha = 0.74f,
-                            horizontalLeftScrimAlpha = 0.68f,
-                            showBottomAccentHairline = true,
-                            modifier = Modifier.fillMaxSize()
-                        )
-                    }
-                }
-
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
