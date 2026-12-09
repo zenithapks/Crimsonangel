@@ -35,7 +35,8 @@ object TorrentUtils {
             // For torrent files we can parse the information out of the file itself
             // without starting the torrent server
             network.client.get(url).use { response ->
-                TorrentHelpers.parseTorrentDetailsFromTorrentFileContent(response.body.byteStream())
+                val stream = response.body?.byteStream() ?: throw DisabledTorrServerException()
+                TorrentHelpers.parseTorrentDetailsFromTorrentFileContent(stream)
             }
         }
         return torrentToTorrentInfo(torrent, title)
