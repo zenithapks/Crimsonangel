@@ -515,7 +515,7 @@ private fun CrimsonAnimeVideoPlayer(
                 )
                 Text(
                     text = episodeTitle,
-                    style = AppTypography.bodySmall.copy(color = CrimsonAngelColors.TextWhite60),
+                    style = AppTypography.bodySmall.copy(color = CrimsonAngelColors.TextWhite54),
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )

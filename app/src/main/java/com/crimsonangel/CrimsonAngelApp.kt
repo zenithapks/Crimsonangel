@@ -40,9 +40,11 @@ class CrimsonAngelApp : Application(), SingletonImageLoader.Factory {
         com.crimsonangel.core.util.TmdbBridge.initDiskCache(cacheDir)
 
         // Register Injekt singletons for Aniyomi-compatible anime source extensions
-        uy.kohesive.injekt.Injekt.addSingletonFactory<Application> { this }
-        uy.kohesive.injekt.Injekt.addSingletonFactory<Context> { this }
-        uy.kohesive.injekt.Injekt.addSingletonFactory { eu.kanade.tachiyomi.network.NetworkHelper(this) }
+        uy.kohesive.injekt.Injekt.addSingletonFactory(uy.kohesive.injekt.api.fullType<Application>()) { this }
+        uy.kohesive.injekt.Injekt.addSingletonFactory(uy.kohesive.injekt.api.fullType<Context>()) { this }
+        uy.kohesive.injekt.Injekt.addSingletonFactory(uy.kohesive.injekt.api.fullType<eu.kanade.tachiyomi.network.NetworkHelper>()) {
+            eu.kanade.tachiyomi.network.NetworkHelper(this)
+        }
 
         // Immediately warm DNS in parallel for all critical media, poster CDN, and metadata hosts
         // BEFORE any UI, catalog, or Coil image requests fire!

@@ -69,7 +69,7 @@ fun AnimeExtensionsSettingsPage(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(vertical = Dimens.spacing8),
-            verticalArrangement = Arrangement.spacedBy(Dimens.spacing10)
+            verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -152,7 +152,7 @@ fun AnimeExtensionsSettingsPage(
                             Icon(
                                 imageVector = Icons.Outlined.DeleteOutline,
                                 contentDescription = "Remove repository",
-                                tint = CrimsonAngelColors.TextWhite60,
+                                tint = CrimsonAngelColors.TextWhite54,
                                 modifier = Modifier.size(18.dp)
                             )
                         }
@@ -216,7 +216,7 @@ fun AnimeExtensionsSettingsPage(
                                     Icon(
                                         imageVector = Icons.Outlined.DeleteOutline,
                                         contentDescription = "Uninstall",
-                                        tint = CrimsonAngelColors.TextWhite60,
+                                        tint = CrimsonAngelColors.TextWhite54,
                                         modifier = Modifier.size(18.dp)
                                     )
                                 }

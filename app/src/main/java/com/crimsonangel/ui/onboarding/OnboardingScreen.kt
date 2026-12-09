@@ -796,21 +796,6 @@ private fun OnboardingPage2Profile(
                                 text = if (isKids) "Kids" else role.displayName,
                                 showLockIcon = isPinSet,
                             )
-                            val activeBannerTitle = remember(pixelBannerKey) {
-                                pixelBannerKey?.takeIf { it.isNotBlank() }?.let { key ->
-                                }
-                            }
-                            if (!activeBannerTitle.isNullOrBlank()) {
-                                Text(
-                                    text = activeBannerTitle,
-                                    style = AppGlassTypography.caption.copy(
-                                        fontSize = 11.sp,
-                                        color = CrimsonAngelColors.TextWhite72
-                                    ),
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
-                                )
-                            }
                         }
                     }
                 }
